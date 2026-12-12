@@ -1,0 +1,15 @@
+# Build artifacts (generated locally from user's official app.asar)
+dist/
+*.asar
+*.asar.zh
+*.bak
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# OS files
+.DS_Store
+Thumbs.db
